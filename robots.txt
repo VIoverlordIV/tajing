@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vioverlordiv.github.io/tajing/sitemap.xml
